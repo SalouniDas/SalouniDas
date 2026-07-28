@@ -1,19 +1,33 @@
 # Hi there, I'm Salouni! 👋
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=39FF14&center=true&vCenter=true&width=600&lines=Master's+Student+in+AI+%26+Robotics;Speech+Processing+%26+Deep+Learning+Enthusiast;Building+Modular+vs.+End-to-End+AI+Pipelines" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=10B981&center=true&vCenter=true&width=750&lines=Optimizing+the+Next+Generation+of+Voice+Intelligence;Teaching+AI+to+Listen,+Perceive,+and+Assist" alt="Typing SVG" />
 </p>
 
 ---
 
-### 🚀 About Me
+## 🤖 Building Intelligent Systems ⭐
 
-I am a Master's student specializing in **Artificial Intelligence and Robotics**. My passion lies at the intersection of speech conversation systems, deep learning architectures, and intelligent automation. I focus heavily on optimizing state-of-the-art models and evaluating structural trade-offs in AI pipelines.
+M.Sc. in Artificial Intelligence & Robotics from **[Hof University of Applied Sciences](https://www.hof-university.com/)**, Germany, with a passion for building intelligent systems that seamlessly combine **speech, language, and robotics**.
 
-- 🛠️ **Current Focus:** Researching and benchmarking modular pipelines (VAD + ASR + LLM + TTS) against holistic end-to-end conversational models.
-- 🎓 **Education:** Pursuing a Master's degree in AI & Robotics.
-- 💬 **Ask me about:** Speech recognition (Whisper), Voice Activity Detection, LLM deployment, and custom AI architecture diagrams.
-- 🎯 **Goals:** Contributing to cutting-edge AI research and building robust, production-ready speech systems.
+My work focuses on designing and evaluating **Conversational AI**, **Speech Processing**, and **Autonomous Robotics** systems, with an emphasis on developing efficient, real-time AI solutions for practical applications.
+
+- 🎓 **M.Sc. Artificial Intelligence & Robotics** — Hof University of Applied Sciences, Germany
+- 🧠 **Specializing in:** Conversational AI, Speech AI, Large Language Models, Robotics & Autonomous Systems
+- 🔬 **Research:** Comparing modular speech pipelines *(VAD → ASR → LLM → TTS)* with end-to-end multimodal conversational models
+- 🤖 **Building with:** Python, PyTorch, Whisper, Hugging Face, Qwen, ROS2, Nav2, Webots & Gazebo
+- ⚡ **Interested in:** Real-time AI, Human–AI Interaction, Voice Intelligence, and Intelligent Robotics
+- 🌍 **Based in Germany** • English (C1) • German (B1)
+
+---
+
+## 🔬 Current Interests
+
+- 🎙️ Conversational AI & Voice Intelligence
+- 🗣️ Automatic Speech Recognition (ASR)
+- 🧩 Large Language Models (LLMs)
+- 👁️ Multimodal AI
+- ⚡ Low-Latency AI Systems
 
 ---
 
@@ -28,22 +42,8 @@ I am a Master's student specializing in **Artificial Intelligence and Robotics**
 
 #### ⚙️ Engineering & Tools
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)
-
----
-
-### 📊 My GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SalouniDas&show_icons=true&theme=tokyonight&count_private=true" alt="Salouni's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SalouniDas&layout=compact&theme=tokyonight" alt="Top Languages" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SalouniDas&theme=tokyonight" alt="GitHub Streak" width="97%" />
-</p>
 
 ---
 
